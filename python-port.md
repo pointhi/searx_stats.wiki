@@ -9,6 +9,7 @@ If we port that project to python, we should define goals before starting progra
 * RSS-Feed with updates (engine isn't working anymore, ...)
 * crawl history
 * admin-panel
+* ssl-rating
 
 ### Database design
 
